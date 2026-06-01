@@ -198,10 +198,7 @@
 
         /* Scroll Hint Animation */
         .scroll-hint {
-            position: absolute;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%);
+            margin-top: 3vw;
             animation: bounce 2s infinite;
             z-index: 10;
             opacity: 0.8;
@@ -210,13 +207,13 @@
 
         @keyframes bounce {
             0%, 20%, 50%, 80%, 100% {
-                transform: translateY(0) translateX(-50%);
+                transform: translateY(0);
             }
             40% {
-                transform: translateY(-20px) translateX(-50%);
+                transform: translateY(-20px);
             }
             60% {
-                transform: translateY(-10px) translateX(-50%);
+                transform: translateY(-10px);
             }
         }
     </style>
@@ -231,12 +228,11 @@
                 <a href="PPOverhaul.rar" download="PPOverhaul.rar" class="download-button">download PPOverhaul</a>
                 <div class="credit">Created by <a href="https://www.instagram.com/jayyvarmaa/"
                         target="_blank">@jayyvarmaa</a></div>
-            </div>
-
-            <div class="scroll-hint">
-                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 9l6 6 6-6"/>
-                </svg>
+                <div class="scroll-hint">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M6 9l6 6 6-6"/>
+                    </svg>
+                </div>
             </div>
         </div>
     </div>
